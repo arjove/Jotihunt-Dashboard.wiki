@@ -1,6 +1,6 @@
 # The sites structure
 
->
+`
     Base mvc
      |
      |--- Dashboard
@@ -22,7 +22,7 @@
      |--- Maps
            |--update
            |--view
->
+`
 
 The base mvc has everything it needs to function out of the box, which is:
 * User Authentication
