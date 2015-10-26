@@ -1,28 +1,28 @@
 # The sites structure
 
-`
-Base mvc
- |
- |--- Dashboard
- |--- Beamer
- |     |--show
- |     |--config
- |--- Hint
- |     |--submit
- |     |--view
- |--- Hunt
- |     |--submit
- |     |--view
- |--- Nieuws
- |     |--view
- |--- Opdrachten
- |     |--submit
- |     |--view
- |--- Notify
- |--- Maps
-       |--update
-       |--view
-`
+>
+    Base mvc
+     |
+     |--- Dashboard
+     |--- Beamer
+     |     |--show
+     |     |--config
+     |--- Hint
+     |     |--submit
+     |     |--view
+     |--- Hunt
+     |     |--submit
+     |     |--view
+     |--- Nieuws
+     |     |--view
+     |--- Opdrachten
+     |     |--submit
+     |     |--view
+     |--- Notify
+     |--- Maps
+           |--update
+           |--view
+>
 
 The base mvc has everything it needs to function out of the box, which is:
 * User Authentication
